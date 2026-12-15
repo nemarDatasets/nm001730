@@ -24,5 +24,7 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Galigani et al. (2025). The somatosensory side of the affordance: How seeing an object influences touch. NeuroImage. https://doi.org/10.1016/j.neuroimage.2025.121427"
+  "HowToAcknowledge": "Galigani et al. (2025). The somatosensory side of the affordance: How seeing an object influences touch. NeuroImage. https://doi.org/10.1016/j.neuroimage.2025.121427",
+  "DatasetDOI": "10.17632/7ftpfv9s7j.1",
+  "Version": "1.0.0"
 }
