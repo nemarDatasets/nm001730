@@ -1,0 +1,1 @@
+5f45a404-c5f4-4c34-8ae4-fb49ad45e8eb autoenable=true bucket=nemar datacenter=us-east-2 encryption=none fileprefix=nm001730/objects/ host=s3.amazonaws.com name=nemar-s3 partsize=1GiB port=80 protocol=https publicurl=https://nemar.s3.us-east-2.amazonaws.com signature=v4 storageclass=STANDARD type=S3 timestamp=1797309663s
