@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Galigani, Mattia": {
+      "orcid": "0000-0002-5233-7719"
+    },
+    "Romeo, Zoe": {
+      "orcid": "0009-0007-9963-3172"
+    },
+    "Bruno, Valentina": {
+      "orcid": "0000-0003-2878-695X"
+    },
+    "Forster, Bettina": {
+      "orcid": "0000-0001-5126-7854"
+    },
+    "Garbarini, Francesca": {
+      "orcid": "0000-0003-1210-0175"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/7ftpfv9s7j.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2025.121427",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001730",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001730",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The somatosensory side of the affordance: How seeing an object influences touch",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "7.56 GB (139 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 18 healthy adults performing a visual and visuotactile affordance task. Participants viewed photographs of cups or houses in one of two colours, with or without vibrotactile stimulation to the right palm. The dataset supports investigation of somatosensory correlates of object affordance, that is, how seeing an object influences touch.",
+  "methods_description": "EEG was recorded at 1024 Hz from 32 active scalp channels plus one EOG channel and one stimulus marker channel, across up to 8 blocks per participant. Stimuli were photographs of cups or houses in red or blue, presented visually alone or paired with vibrotactile stimulation to the right palm. No behavioural responses were collected. Source EEGLAB files were converted to BIDS in BrainVision format.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "affordance"
+    },
+    {
+      "term": "visuotactile integration"
+    },
+    {
+      "term": "somatosensory processing"
+    },
+    {
+      "term": "Touch Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
+    }
+  ],
+  "source_hash": "388d1dd73c323c13b5a8e3a0ae6e37f950c2c932052e88a7fad2b2314820dc07"
+}
