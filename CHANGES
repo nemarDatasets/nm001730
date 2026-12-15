@@ -1,0 +1,5 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion from Mendeley Data version 1 (DOI 10.17632/7ftpfv9s7j.1).
+  - 138 of 143 source recordings converted to BrainVision format.
+  - 6 recordings omitted due to incomplete .set/.fdt pairs in source (see README Scope).
+  - Event codes remapped per trigger.rtf; boundary (code 255) added for hardware sync pulses.
