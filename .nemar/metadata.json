@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The somatosensory side of the affordance: How seeing an object influences touch",
-  "description": "EEG recordings from 18 healthy adults performing a visual and visuotactile affordance task. Participants viewed photographs of cups or houses in one of two colours, with or without vibrotactile stimulation of the right palm. The dataset supports investigation of somatosensory correlates of object affordance and how seeing an object influences touch.",
-  "methods_description": "EEG was recorded at 1024 Hz from 32 active scalp channels, plus one EOG channel and one stimulus marker channel, across up to 8 blocks per participant. Stimuli were photographs of cups or houses in red or blue, presented alone or paired with vibrotactile stimulation of the right palm. No behavioural responses were collected. Data were converted from EEGLAB format to BrainVision format in BIDS.",
+  "description": "EEG recordings from 18 healthy adults performing a visual and visuotactile affordance task. Participants viewed photographs of cups or houses in one of two colours, with or without vibrotactile stimulation to the right palm. The dataset supports investigation of how seeing a graspable object modulates somatosensory processing.",
+  "methods_description": "EEG was recorded at 1024 Hz from 32 active scalp channels plus one EOG channel and one STIM channel. Participants viewed cup or house images in blue or red, with or without vibrotactile stimulation to the right palm, across up to 8 blocks. Data were converted from EEGLAB .set/.fdt format to BrainVision format for BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,19 +31,20 @@
       "term": "affordance"
     },
     {
-      "term": "visuotactile processing"
+      "term": "visuotactile integration"
     },
     {
-      "term": "Somatosensory Cortex",
+      "term": "somatosensory processing"
+    },
+    {
+      "term": "Touch Perception",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
-      "term": "touch perception"
-    },
-    {
-      "term": "vibrotactile stimulation"
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
     }
   ],
   "related_identifiers": [
@@ -78,6 +79,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
